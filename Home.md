@@ -1,1 +1,1 @@
-Welcome to the FusionBotCore wiki!
+# Документация Fusion Bot Core!
