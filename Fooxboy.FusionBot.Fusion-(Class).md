@@ -3,10 +3,10 @@
 * [Fusion(IGetUpdates upd, IFusionCommand notCommand, IFusionSendMessage sendMessage, bool fullLog = true, bool logJson = false)](пвпвапв)
 
 # Методы
-* [Stop()](Fooxboy.FusionBot.Fusion.Stop (method))
+* [Stop()](Fooxboy.FusionBot.Fusion.Stop-(method))
 * [SetCommand(IFusionCommand command)](df) **(Метод устарел. Он скоро будет удален)**
-* [SetCommands(params IFusionCommand[] commands)](Fooxboy.FusionBot.Fusion.SetCommands (method))
-* [Start(object token, long groupId)](Fooxboy.FusionBot.Fusion.Start (method))
+* [SetCommands(params IFusionCommand[] commands)](Fooxboy.FusionBot.Fusion.SetCommands-(method))
+* [Start(object token, long groupId)](Fooxboy.FusionBot.Fusion.Start-(method))
 # События
 * [NewMessageEvent](sfdfsd)
 
