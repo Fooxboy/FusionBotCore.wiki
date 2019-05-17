@@ -2,7 +2,7 @@
 # Классы:  
 * [ArgumentsSupport](sfdfgdfg)
 * [Delegates](dvcx)
-* [Fusion](bcvbc)
+* [Fusion](Fooxboy.FusionBot.Fusion-(Class))
 * [Globals](fdvfdv)
 * [Log](easdsd)
 * [PayloadBuilder](gfdfgdf)
