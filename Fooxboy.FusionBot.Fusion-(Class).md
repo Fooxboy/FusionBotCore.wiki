@@ -1,6 +1,6 @@
 **Fooxboy.FusionBot.Fusion** _- Основной класс библиотеки, в который используется для инициализации бота._
 # Конструкторы
-* [Fusion(IGetUpdates upd, IFusionCommand notCommand, IFusionSendMessage sendMessage, bool fullLog = true, bool logJson = false)](пвпвапв)
+* [Fusion(IGetUpdates upd, IFusionCommand notCommand, IFusionSendMessage sendMessage, bool fullLog = true, bool logJson = false)](Fooxboy.FusionBot.Fusion-(constructor))
 
 # Методы
 * [Stop()](Fooxboy.FusionBot.Fusion.Stop-(method))
