@@ -1,11 +1,11 @@
 **Fooxboy.FusionBot** - _Основной неймспейс библиотеки. Содержит в себе все главные и ключевые классы._
 # Классы:  
-* [ArgumentsSupport](sfdfgdfg)
-* [Delegates](dvcx)
+* [ArgumentsSupport](Fooxboy.FusionBot.ArgumentsSupport-(Class))
+* [Delegates](Fooxboy.FusionBot.Delegates-(class))
 * [Fusion](Fooxboy.FusionBot.Fusion-(Class))
 * [Globals](fdvfdv)
 * [Log](easdsd)
-* [PayloadBuilder](gfdfgdf)
+* [PayloadBuilder](Fooxboy.FusionBot.PayloadBuilder-(class))
 * [Processor](bcbcvb)
 * [TypeResponse](sdfsdfsd)
 # Интерфейсы:
@@ -15,5 +15,5 @@
 * [INotCommand](аываыв)
 * [ISendMessage](исмисм)
 # Неймспейсы:
-* [BotsLongPoll](выаыва)
+* [BotsLongPoll](Fooxboy.FusionBot.BotsLongPoll-(namespace))
 * [Models](ыаваыв)
