@@ -1,4 +1,4 @@
 **Fooxboy.FusionBot.ArgumentsSupport** _- класс для поодержки аргументов команд._
 # Методы
-* [FindMethod(List<object> arguments, string @namespace, MessageVK msg, object data, Assembly assembly)](ываыв)
+* [FindMethod(List<object> arguments, string namespace, MessageVK msg, object data, Assembly assembly)](ываыв)
 # Примеры
