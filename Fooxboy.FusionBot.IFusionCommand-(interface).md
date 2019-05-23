@@ -8,5 +8,6 @@ public interface IFusionCommand
 * `string PrivateName` - Локальное имя команды. Сейчас нигде не используется, в будущем будет использоваться для статистики.
 * `string Command` - Имя команды на английском, на которое бот будет реагировать, если она вызвана сообщением или нажатием на кнопку.
 * `TypeResponse TypeResponse`  - Тип ответа команды. См. подробное описание [TypeResponse](Fooxboy.FusionBot.TypeResponse-(enum))
-
+# Методы
+* `object Execute(MessageVK message)` - метод, который вызывается, когда пользователь ввел текущую команду. `MessageVK message` - экзмпляр сообщения. Тип ответа должен соответствовать типу ответа команды, которая указывается в свойстве `TypeResponse`. Посмотреть объекты которые могут возращаться при вызове можно посмотреть здесь: [Fooxboy.FusionBot.Models.TypeResponse](dfsgjhj) 
 # Примеры
