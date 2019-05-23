@@ -1,4 +1,4 @@
-```
+``` csharp
 public enum TypeResponse { Text = 1,
         Photo = 2,
         TextAndPhoto = 3,
